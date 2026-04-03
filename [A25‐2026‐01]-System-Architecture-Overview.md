@@ -1,5 +1,5 @@
 # [A25-2026-01] System Architecture Overview
-##### Author: ✅ `Jaspher Galvez` | Last Updated: April 2026
+##### Author: `Jaspher Galvez` | Last Updated: April 2026
 
 ---
 
