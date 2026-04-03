@@ -7,7 +7,7 @@
 Welcome to the central technical repository for the **A25 SCADA**. This wiki is structured to be the main documentation and technical knowledge centre for all things related to the development of the A25 SCADA and related projects. Refer to [Navigation](#-navigation) for quick-access links.
 
 ### 🗺️ Navigation
-* **[System Overview](#system-overview)**
+* **[System Overview](#https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/%5BA25‐2026‐01%5D-System-Architecture-Overview)**
 * **[System Access & Resources](#-system-access)**
 * **[Technical Articles](#-technical-articles-wiki-pages)**
 
