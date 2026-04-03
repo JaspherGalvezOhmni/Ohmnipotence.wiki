@@ -5,7 +5,7 @@
 
 We adhere to OHMNI's standards of documentation and writing; thus, all requests to contribute to Ohmni's wiki must be submitted via pull requests, subject to approval of the R&D head and/or board members.
 
-# [PROJECTS](#projects) | [WHITEPAPERS](#whitepapers)
+# [PROJECTS](#projects) | [WHITEPAPERS](#whitepapers) | [CONTACTS](#contacts)
 ***
 
 # PROJECTS
@@ -13,3 +13,10 @@ We adhere to OHMNI's standards of documentation and writing; thus, all requests 
 
 ***
 # WHITEPAPERS
+
+***
+# CONTACTS
+| NAME | DEPT | CONTACT |
+| Jaspher | R&D | jaspher.galvez@ohmni.com.au |
+| Marcus | Director | marcus.dudley@ohmni.com.au |
+
