@@ -17,6 +17,7 @@ We adhere to OHMNI's standards of documentation and writing; thus, all requests 
 ***
 # CONTACTS
 | NAME | DEPT | CONTACT |
+| -- | -- | -- |
 | Jaspher | R&D | jaspher.galvez@ohmni.com.au |
 | Marcus | Director | marcus.dudley@ohmni.com.au |
 
