@@ -7,7 +7,7 @@
 Welcome to the central technical repository for the **A25 SCADA**. This wiki is structured to be the main documentation and technical knowledge centre for all things related to the development of the A25 SCADA and related projects. Refer to [Navigation](#-navigation) for quick-access links.
 
 ### 🗺️ Navigation
-* **[System Overview](#https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/%5BA25‐2026‐01%5D-System-Architecture-Overview)**
+* **[System Overview](#-system-overview)**
 * **[System Access & Resources](#-system-access)**
 * **[Technical Articles](#-technical-articles-wiki-pages)**
 
@@ -40,7 +40,7 @@ The A25 Scada project is a high-performance data bridge developed to connect an 
 These articles document specific R&D components throughout the A25 SCADA development cycle. These serve to validate the learnings and serve as documentation and dives into more details such as troubleshooting, how-tos, and the rationale behind development.
 
 ### 🏗️ Engineering & Backend
-* [A25-2026-01] [System Architecture & Data Flow](LINK)
+* [A25-2026-01] [System Architecture & Data Flow](#https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/%5BA25‐2026‐01%5D-System-Architecture-Overview)
 
 ### 🖥️ Frontend & UI/UX
 * [A25-2026-02] [ARTICLE 2](LINK)
