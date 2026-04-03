@@ -1,4 +1,4 @@
-# [A25-2026-01] System Architecture Overview
+`[A25-2026-01] System Architecture Overview`
 ##### Author: `Jaspher Galvez` | Last Updated: April 2026
 
 ---
