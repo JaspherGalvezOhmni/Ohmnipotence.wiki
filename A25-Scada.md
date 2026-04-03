@@ -40,7 +40,7 @@ The A25 Scada project is a high-performance data bridge developed to connect an 
 These articles document specific R&D components throughout the A25 SCADA development cycle. These serve to validate the learnings and serve as documentation and dives into more details such as troubleshooting, how-tos, and the rationale behind development.
 
 ### 🏗️ Engineering & Backend
-* [A25-2026-01] [System Architecture & Data Flow](#https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/%5BA25‐2026‐01%5D-System-Architecture-Overview)
+* [A25-2026-01] [System Architecture & Data Flow](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/%5BA25‐2026‐01%5D-System-Architecture-Overview)
 
 ### 🖥️ Frontend & UI/UX
 * [A25-2026-02] [ARTICLE 2](LINK)
