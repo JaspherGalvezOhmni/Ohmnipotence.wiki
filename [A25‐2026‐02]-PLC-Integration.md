@@ -158,7 +158,7 @@ FastAPI:
 
 ## Configuration
 
-Set in `.env` (see [Deployment Guide](./deployment-guide.md)):
+Set in `.env` (see [Deployment Guide](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/A25-Scada-Deployment-Guide)):
 
 PLC_IP=192.168.2.30
 
