@@ -1,5 +1,4 @@
 ![alt](https://github.com/JaspherGalvezOhmni/Ohmnipotence/blob/main/Ohmni_Logo_RGB_Blue.svg)
-*
 ***
 Welcome to Ohmnipotence - Ohmni's library of documentation. Here you will find links to all of Ohmni's past and current projects, as well as all documentation related to projects, white papers, case studies, both published and internal.
 
