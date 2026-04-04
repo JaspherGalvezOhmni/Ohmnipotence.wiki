@@ -90,7 +90,7 @@ The Allen-Bradley PLC is the authoritative source of truth for all physical meas
 - **Library:** PyLogix (Python)
 - **Access:** Read-only for most tags; a small whitelist of command tags can be written
 
-See [A25-2026-02 — PLC Integration](./A25-2026-02-plc-integration.md) for details.
+See [A25-2026-02 — PLC Integration](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/%5BA25‐2026‐02%5D-PLC-Integration) for details.
 
 ---
 
@@ -127,7 +127,7 @@ All historical data is persisted to a PostgreSQL database extended with Timescal
 - Tag metadata (name, datatype, active status) lives in `historian.tag_lookup`
 - User accounts are stored in `app.users`
 
-See [A25-2026-03 — Data Pipeline & Historian](./A25-2026-03-data-pipeline.md) for details.
+See [A25-2026-03 — Data Pipeline & Historian](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/%5BA25‐2026‐03%5D-Data-Pipeline-&-Historian) for details.
 
 ---
 
@@ -139,7 +139,7 @@ A React single-page application (SPA) built with Vite and served by Nginx. Nginx
 - **Historical data:** Fetches from `/api/historian` with LRU caching to avoid redundant requests
 - **Authentication:** JWT stored in localStorage, appended to every request by an Axios interceptor
 
-See [A25-2026-06 — Frontend Architecture](./A25-2026-06-frontend-architecture.md) for details.
+See [A25-2026-06 — Frontend Architecture](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/%5BA25‐2026‐06%5D-Frontend-Architecture) for details.
 
 ---
 
