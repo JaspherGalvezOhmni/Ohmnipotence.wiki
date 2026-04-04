@@ -26,7 +26,7 @@ The A25 Scada project is a high-performance data bridge developed to connect an 
 | **Live Dashboard** | [http://100.120.244.110](http://100.120.244.110) (Tailscale Required) |
 | **Source Code** | [Main Repository](https://github.com/JaspherGalvezOhmni/A25_ScadaSystem) |
 | **Admin Access** | Request credentials from [`Jaspher Galvez`](#contact-information) or [`Marcus Dudley`](#contact-information) |
-| **VPN Setup** | [[Deployment Guide#tailscale-connectivity]] (Will be added)| 
+| **Setup** | [Deployment Guide](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/A25-Scada-Deployment-Guide) See TailscaleConnectivity| 
 
 ---
 
@@ -41,14 +41,19 @@ The A25 Scada project is a high-performance data bridge developed to connect an 
 These articles document specific R&D components throughout the A25 SCADA development cycle. These serve to validate the learnings and serve as documentation and dives into more details such as troubleshooting, how-tos, and the rationale behind development.
 
 ### 🏗️ Engineering & Backend
-* [A25-2026-01] [System Architecture & Data Flow](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/%5BA25‐2026‐01%5D-System-Architecture-Overview)
+* [[A25‐2026‐01] System Architecture Overview](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/%5BA25‐2026‐01%5D-System-Architecture-Overview)
+* [[A25‐2026‐02] PLC Integration](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/%5BA25‐2026‐02%5D-PLC-Integration)
+* [[A25‐2026‐03] Data Pipeline & Historian](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/%5BA25‐2026‐03%5D-Data-Pipeline-&-Historian)
+* [[A25‐2026‐04] API Reference](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/%5BA25‐2026‐04%5D-API-Reference)
+* [[A25‐2026‐05] Authentication & Role‐Based Access (RBA) Control](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/%5BA25‐2026‐05%5D-Authentication-&-Role‐Based-Access-(RBA)-Control)
 
 ### 🖥️ Frontend & UI/UX
-* [A25-2026-02] [ARTICLE 2](LINK)
+* [[A25‐2026‐06] Frontend Architecture](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/%5BA25‐2026‐06%5D-Frontend-Architecture)
+* [[A25‐2026‐07] Dashboard Pages Guide](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/%5BA25‐2026‐07%5D-Dashboard-Pages-Guide)
 
 ## 🛠️ Maintenance and User Guides
-* **[[Deployment Guide](#deployment-guide)]**: How to set up the Raspberry Pi, Docker, and environment.
-* **[[A25 SCADA Readme](#readme)]**: How to access, operate, and maintain the A25 SCADA.
+* **[[Deployment Guide](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/A25-Scada-Deployment-Guide)]**: How to set up the Raspberry Pi, Docker, and environment.
+* **[[Operation Manual](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/A25-SCADA-Operations-Guide)]**: How to access, operate, and maintain the A25 SCADA.
 
 ---
 
