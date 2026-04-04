@@ -1,4 +1,4 @@
-![alt](https://github.com/JaspherGalvezOhmni/Ohmnipotence/blob/main/Ohmni_Logo_RGB_Blue.svg)
+![alt](https://github.com/JaspherGalvezOhmni/Ohmnipotence/blob/main/Ohmni_Logo_RGB_Blue.svg) ![alt](https://github.com/JaspherGalvezOhmni/Ohmnipotence/blob/main/images.png)
 # 💻 Ohmni A25 SCADA: Technical Knowledge Base
 ##### Status: ✅ `[CURRENT]`
 > **Project Lead:** Jaspher Galvez (Project Lead R&D Engineer)
