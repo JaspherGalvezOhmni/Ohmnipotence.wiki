@@ -7,7 +7,7 @@
 Welcome to the central technical repository for the **A25 SCADA**. This wiki is structured to be the main documentation and technical knowledge centre for all things related to the development of the A25 SCADA and related projects. Refer to [Navigation](#-navigation) for quick-access links.
 
 ### 🗺️ Navigation
-* **[System Overview](#-system-overview)**
+* **[System Overview](#system-overview)**
 * **[System Access & Resources](#-system-access)**
 * **[Technical Articles](#-technical-articles-wiki-pages)**
 
@@ -15,7 +15,7 @@ Welcome to the central technical repository for the **A25 SCADA**. This wiki is 
 
 ## System Overview
 
-The A25 Scada project is a high-performance data bridge developed to connect an industrial PLC infrastructure designed by Ohmni contracted under Amber Kinetics Australia (AKA's) for their Flywheel Energy Storage System upgrades with a modern web-based analytics and visualisation. This Wiki serves as the official documentation for [Phase 1 (Core Infrastructure)](#phase-1-validated-outcomes), and future Phases, as well as their validated outcomes and status tracking.
+The A25 Scada project is a high-performance data bridge developed to connect an industrial PLC infrastructure designed by Ohmni contracted under Amber Kinetics Australia (AKA's) for their Flywheel Energy Storage System upgrades with a modern web-based analytics and visualisation. This Wiki serves as the official documentation for the beta release, and future releases, as well as their validated outcomes and status tracking.
 
 ---
 
