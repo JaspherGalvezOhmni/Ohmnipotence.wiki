@@ -8,7 +8,7 @@ We adhere to OHMNI's standards of documentation and writing; thus, all requests 
 ***
 
 # PROJECTS
-* [[A25 SCADA]](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/A25-Scada)
+* [[A25 SCADA]](https://github.com/JaspherGalvezOhmni/Ohmnipotence/wiki/💻-Ohmni-A25-SCADA:-Technical-Knowledge-Base)
 
 ***
 # WHITEPAPERS
